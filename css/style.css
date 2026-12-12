@@ -1,10 +1,10 @@
 :root {
-    --primaryText: rgba(191, 192, 161, 0.84);
-    --secondaryText: rgba(41, 126, 87, 0.84);
-    --primary: rgba(41, 126, 87, 0.84);
-    --secondary: rgba(109, 164, 139, 0.84); 
-    --buttonHover: rgba(109, 164, 139, 0.84);
-    --smallButtonHover: rgba(0, 0, 0, .25);
+    --primaryText: #F1E6D2;
+    --secondaryText: #789B83;
+    --primary: #789B83;
+    --secondary: #789B83; 
+    --buttonHover: #355B49;
+    --smallButtonHover: #C18B61;
 }
 
 html {
